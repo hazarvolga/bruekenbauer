@@ -12,9 +12,15 @@
 
 - Creation method: Custom project imported with Git
 - Execution directory: `./`
-- Build command: `HUSKY=0 npm ci --include=dev --no-audit --no-fund && npm run build:infomaniak`
-- Launch command: `npm run start:infomaniak`
+- Build command: `git pull --ff-only origin main && sh scripts/infomaniak-node.sh build`
+- Launch command: `sh scripts/infomaniak-node.sh start`
 - Listening port: use the dynamic `PORT` value supplied by Infomaniak; do not hardcode it.
+
+The Manager's Node.js selector tracks a major version. The build script installs
+the official runtime pinned in `.nvmrc` when the Manager provides a different
+patch. The script verifies the archive against the release checksum,
+stores it under `.infomaniak/`, and uses it for both build and launch. The
+commands log the exact Node.js version and Git revision.
 
 ## Environment Variables
 
