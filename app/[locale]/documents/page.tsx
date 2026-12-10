@@ -34,6 +34,13 @@ const copy = {
         description:
           "Overview of corporate engineering philosophy, Swiss distribution precision, and strategic partnership models.",
       },
+      "PML-CS-2026": {
+        title: "PML Standard Current Sensors Portfolio 2026",
+        type: "Portfolio",
+        status: "Active",
+        description:
+          "Selection guide to six PML standard current sensor families with circular and rectangular apertures for electric mobility, industrial automation, and energy systems.",
+      },
     },
   },
   de: {
@@ -66,6 +73,13 @@ const copy = {
         description:
           "Überblick über Engineering-Philosophie, Schweizer Distributionspräzision und strategische Partnerschaftsmodelle.",
       },
+      "PML-CS-2026": {
+        title: "Portfolio der PML-Standardstromsensoren 2026",
+        type: "Portfolio",
+        status: "Aktiv",
+        description:
+          "Auswahlleitfaden zu sechs PML-Standardstromsensorfamilien mit runden und rechteckigen Öffnungen für Elektromobilität, Industrieautomation und Energiesysteme.",
+      },
     },
   },
   fr: {
@@ -97,6 +111,13 @@ const copy = {
         status: "Actif",
         description:
           "Présentation de la philosophie d'ingénierie, de la précision suisse de distribution et des modèles de partenariat stratégique.",
+      },
+      "PML-CS-2026": {
+        title: "Portefeuille de capteurs de courant standard PML 2026",
+        type: "Portfolio",
+        status: "Actif",
+        description:
+          "Guide de sélection de six familles de capteurs de courant standard PML à ouverture circulaire ou rectangulaire pour la mobilité électrique, l’automatisation industrielle et les systèmes énergétiques.",
       },
     },
   },
@@ -136,12 +157,14 @@ export default async function DocumentsPage({ params }: { params: Promise<{ loca
                 </p>
 
                 <div className="mt-6 grid grid-cols-2 gap-3 border-t border-graphite-muted/40 pt-4 font-mono text-[10px] uppercase text-outline">
-                  <div className="min-h-11">
-                    <span className="block text-[8px] leading-snug tracking-wider text-outline/60">
-                      {localized.revision}
-                    </span>
-                    <span className="font-semibold text-industrial-silver">{doc.revision}</span>
-                  </div>
+                  {doc.revision ? (
+                    <div className="min-h-11">
+                      <span className="block text-[8px] leading-snug tracking-wider text-outline/60">
+                        {localized.revision}
+                      </span>
+                      <span className="font-semibold text-industrial-silver">{doc.revision}</span>
+                    </div>
+                  ) : null}
                   <div className="min-h-11">
                     <span className="block text-[8px] leading-snug tracking-wider text-outline/60">
                       {localized.fileSize}

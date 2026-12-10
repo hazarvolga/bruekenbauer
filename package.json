@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "engines": {
-    "node": ">=24 <25"
+    "node": ">=24.24.0 <25"
   },
   "scripts": {
     "dev": "next dev",
@@ -18,28 +18,39 @@
     "prepare": "husky",
     "test:e2e": "playwright test"
   },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.34"
+    }
+  },
+  "pnpm": {
+    "overrides": {
+      "next>postcss": "8.5.34"
+    }
+  },
   "dependencies": {
     "clsx": "^2.1.1",
     "framer-motion": "^11.18.2",
-    "next": "15.5.18",
+    "next": "15.5.29",
     "next-intl": "^4.12.0",
     "next-themes": "^0.4.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "resend": "^3.5.0",
+    "sharp": "0.35.6",
     "tailwind-merge": "^2.6.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.6.1",
     "@commitlint/config-conventional": "^19.6.0",
-    "@next/eslint-plugin-next": "15.5.18",
+    "@next/eslint-plugin-next": "15.5.29",
     "@playwright/test": "^1.49.1",
     "@types/node": "^24.0.0",
     "@types/react": "^19.0.7",
     "@types/react-dom": "^19.0.3",
     "autoprefixer": "^10.4.20",
     "eslint": "^9.18.0",
-    "eslint-config-next": "15.5.18",
+    "eslint-config-next": "15.5.29",
     "husky": "^9.1.7",
     "lint-staged": "^15.3.0",
     "postcss": "^8.5.1",

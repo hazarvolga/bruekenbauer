@@ -3,7 +3,7 @@
 ## Target
 
 - Hosting ID: `681272`
-- Runtime: Node.js 24
+- Runtime: Node.js 24.24.0 or newer within the 24.x line
 - Staging domain: `staging.brueckenbauer-gmbh.ch`
 - Production domains: `brueckenbauer-gmbh.ch`, `www.brueckenbauer-gmbh.ch`
 - Keep the existing Site Creator site available until the production cutover is verified.

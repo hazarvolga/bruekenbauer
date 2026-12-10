@@ -734,4 +734,18 @@ export const documents = [
       "Overview of corporate engineering philosophy, Swiss distribution precision, and strategic partnership models.",
     downloadHref: "/documents/brueckenbauer-company-profile.pdf",
   },
+  {
+    id: "PML-CS-2026",
+    title: "PML Standard Current Sensors Portfolio 2026",
+    updated: "2026-12-06",
+    type: "Portfolio",
+    revision: "",
+    status: "Active",
+    issueDate: "2026",
+    documentType: "Technical portfolio",
+    fileSize: "741 kB",
+    description:
+      "Selection guide to six PML standard current sensor families with circular and rectangular apertures for electric mobility, industrial automation, and energy systems.",
+    downloadHref: "/documents/pml-standard-current-sensors-portfolio-2026.pdf",
+  },
 ];
