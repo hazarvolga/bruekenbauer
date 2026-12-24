@@ -748,4 +748,19 @@ export const documents = [
       "Selection guide to six PML standard current sensor families with circular and rectangular apertures for electric mobility, industrial automation, and energy systems.",
     downloadHref: "/documents/pml-standard-current-sensors-portfolio-2026.pdf",
   },
+  {
+    id: "BR-BRO-2026",
+    title: "BRÜCKENBAUER PRODUCT PORTFOLIO BROCHURE 2026",
+    updated: "2026-12-24",
+    type: "Portfolio",
+    revision: "",
+    status: "Active",
+    issueDate: "2026",
+    documentType: "Product brochure",
+    fileSize: "840 kB",
+    description:
+      "An overview of our product portfolio, featuring temperature, pressure and flow sensors, current and position sensors, power management solutions, passive components, electromagnetic compatibility (EMC) products, electromechanical components and acoustic solutions.",
+    downloadHref: "/documents/brueckenbauer_portfolio_brochure.pdf",
+    preview: true,
+  },
 ];

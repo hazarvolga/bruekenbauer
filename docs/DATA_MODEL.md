@@ -78,6 +78,10 @@ type PowerManagementFamily = {
 };
 ```
 
+### Documents
+
+Each entry in `documents` in `data/products.ts` has an ID matching the English, German and French copy in `app/[locale]/documents/page.tsx`. Set `preview: true` to open the same PDF as `downloadHref` in a new tab alongside the download action. The product portfolio brochure (`BR-BRO-2026`) uses this option.
+
 ## Relationships
 
 ```
@@ -94,13 +98,13 @@ Used for both product and industry route segments.
 
 ## Image conventions
 
-| Asset type           | Path pattern                                     |
-| -------------------- | ------------------------------------------------ |
-| Product images       | `/public/images/products/<slug>-ai.png`          |
+| Asset type           | Path pattern                                                   |
+| -------------------- | -------------------------------------------------------------- |
+| Product images       | `/public/images/products/<slug>-ai.png`                        |
 | Product group covers | `/public/images/product-groups-premium/dark/<slug>-cover.webp` |
-| Industry images      | `/public/images/industries/<slug>.webp`          |
-| Source PNG archive   | `/asset-sources/images/...`                      |
-| Page heroes          | `/public/images/generated/<page>.webp`           |
+| Industry images      | `/public/images/industries/<slug>.webp`                        |
+| Source PNG archive   | `/asset-sources/images/...`                                    |
+| Page heroes          | `/public/images/generated/<page>.webp`                         |
 
 All images served via `next/image` with explicit dimensions.
 
